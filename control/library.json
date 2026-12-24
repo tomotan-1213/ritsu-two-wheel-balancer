@@ -1,0 +1,6 @@
+{
+  "name": "balancer-control",
+  "version": "1.0.0",
+  "description": "二輪倒立振子の制御計算",
+  "build": { "srcDir": ".", "includeDir": "." }
+}

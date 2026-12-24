@@ -2,3 +2,8 @@ build/
 .venv/
 __pycache__/
 sim/out/
+.pio/
+secrets.h
+fp-info-cache
+*-backups/
+*.kicad_prl
