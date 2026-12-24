@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Noto Sans JP, Noto Sans CJK JP, BIZ UDPGothic, sans-serif" font-size="16" fill="#222">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="1000" height="470" fill="#fff"/>
+<text x="20" y="32" text-anchor="start" font-size="14">1 周期（5 ms）ごとの計算</text>
+<rect x="20" y="60" width="160" height="110" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="100.0" y="99.0" text-anchor="middle" font-weight="bold" fill="#222">センサ</text>
+<text x="100.0" y="121.0" text-anchor="middle" font-size="14">加速度・ジャイロ</text>
+<text x="100.0" y="143.0" text-anchor="middle" font-size="14">エンコーダ</text>
+<rect x="240" y="60" width="200" height="110" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="340.0" y="99.0" text-anchor="middle" font-weight="bold" fill="#222">推定</text>
+<text x="340.0" y="121.0" text-anchor="middle" font-size="14">カルマンフィルタ</text>
+<text x="340.0" y="143.0" text-anchor="middle" font-size="14">外乱オブザーバ</text>
+<rect x="500" y="60" width="200" height="110" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="600.0" y="110.0" text-anchor="middle" font-weight="bold" fill="#0b5cad">状態フィードバック</text>
+<text x="600.0" y="132.0" text-anchor="middle" font-size="14">4 つのずれ × ゲイン</text>
+<rect x="760" y="60" width="220" height="110" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="870.0" y="99.0" text-anchor="middle" font-weight="bold" fill="#222">出力の仕上げ</text>
+<text x="870.0" y="121.0" text-anchor="middle" font-size="14">左右の差（曲がる）</text>
+<text x="870.0" y="143.0" text-anchor="middle" font-size="14">不感帯の補償</text>
+<path d="M180 115H238" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M440 115H498" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M700 115H758" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="215" width="200" height="60" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="600.0" y="240.0" text-anchor="middle" font-weight="bold" fill="#222">目標の位置と速さ</text>
+<text x="600.0" y="262.0" text-anchor="middle" font-size="14">押されたら寄せる</text>
+<path d="M600 215V172" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="760" y="215" width="220" height="60" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="870.0" y="251.0" text-anchor="middle" font-weight="bold" fill="#222">モータと機体</text>
+<path d="M870 170V213" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M870 275V305H100V172" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="485" y="298" text-anchor="middle" font-size="14">機体の動きをセンサで測る</text>
+<path d="M20 335H980" stroke="#bbb"/>
+<text x="20" y="362" text-anchor="start" font-size="14">事前の計算（PC）</text>
+<rect x="20" y="380" width="160" height="70" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="100.0" y="410.0" text-anchor="middle" font-weight="bold" fill="#222">機体パラメータ</text>
+<text x="100.0" y="432.0" text-anchor="middle" font-size="14">params.json</text>
+<rect x="240" y="380" width="200" height="70" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="340.0" y="410.0" text-anchor="middle" font-weight="bold" fill="#222">カルマンフィルタの設計</text>
+<text x="340.0" y="432.0" text-anchor="middle" font-size="14">kalman_design.py</text>
+<rect x="500" y="380" width="200" height="70" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="600.0" y="410.0" text-anchor="middle" font-weight="bold" fill="#222">LQR の設計</text>
+<text x="600.0" y="432.0" text-anchor="middle" font-size="14">lqr_design.py</text>
+<path d="M180 405H238" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M100 380V368H600V378" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M340 380V172" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M720 415H740V190H650V172" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M700 415H720" stroke="#444" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="330" text-anchor="start" font-size="14">係数</text>
+<text x="748" y="330" text-anchor="start" font-size="14">ゲイン</text>
+</svg>
